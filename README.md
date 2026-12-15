@@ -1,67 +1,66 @@
-# Divya Sree J — Developer Portfolio
+# Divya Sree J — Personal Portfolio Website
 
-A modern, responsive static portfolio website built with **HTML5**, **CSS3**, and **vanilla JavaScript**, ready for free hosting on **GitHub Pages** (`https://divyasree0609.github.io`).
+A beginner-friendly, responsive static portfolio built with **HTML5**, **CSS3**, and **vanilla JavaScript** — ready for free hosting on **GitHub Pages** at `https://divyasree0609.github.io`.
 
 ## Folder Structure
 
 ```text
 portfolio/
-├── index.html
-├── favicon.svg
-├── .nojekyll
-├── .gitignore
-├── README.md
+├── index.html                        # Webpage structure & all 8 portfolio sections
+├── favicon.svg                       # "DS" monogram tab icon
+├── .nojekyll                         # Lets GitHub Pages serve files directly
+├── .gitignore                        # Keeps OS temporary files out of Git
+├── README.md                         # Setup & customization guide
 ├── css/
-│   └── style.css
+│   └── style.css                     # Theme colors, typography, and responsive layout
 ├── js/
-│   └── script.js
+│   └── script.js                     # Theme toggle, typing effect, filters, scroll effects
 └── assets/
-    ├── resume.pdf
+    ├── resume.pdf                    # Your downloadable & viewable resume PDF
     └── images/
-        └── profile-placeholder.svg
+        ├── profile.jpg               # Compressed portrait (~600px wide) used on the site
+        └── original/                 # Backup copy of your original photo
 ```
 
-## Features
+## Updating Your Photo & Resume Later
 
-- Dark theme by default with a persistent light/dark mode toggle
-- Purple-to-blue gradient accents and Inter typography
-- Scroll progress bar and active navigation link highlighting
-- Mobile-first layout with responsive hamburger drawer
-- Hero typing animation (`AI/ML Engineer`, `Data Enthusiast`, `Full-Stack Developer`)
-- Filterable project grid (`All` / `AI-ML` / `Web`)
-- Scroll reveal animations with `IntersectionObserver` and `prefers-reduced-motion` support
-- Contact form supporting Formspree with automatic `mailto:` fallback
+- **Resume**: To update your resume, replace `assets/resume.pdf` with the new file and keep the same name.
+- **Profile Photo**: Replace `assets/images/profile.jpg` with your new photo (keep the same filename `profile.jpg`, ideally ~600px wide and under 200 KB). Keep a copy of your full-size photo in `assets/images/original/`.
 
-## Placeholders to Replace Before Publishing
+## Placeholders to Replace Before Sharing Widely
 
-1. **Profile Photo**: Replace `assets/images/profile-placeholder.svg` with your own photo (e.g., `assets/images/profile.jpg`) and update the `src` on `<img class="profile-avatar">` in `index.html`.
-2. **Resume PDF**: Replace `assets/resume.pdf` with your actual resume PDF file.
-3. **Project Links**: In `index.html` under `#projects`, replace `href="#"` on each card's **GitHub** and **Live Demo** buttons with your actual repository and demo URLs.
-4. **Formspree ID**: Create a free form at [formspree.io](https://formspree.io) and replace `YOUR_FORMSPREE_ID` in `<form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID">` inside `index.html`. (Until replaced, submitting the form opens your visitor's email client to `dsree3947@gmail.com`.)
+1. **Project Links (`index.html`)**:
+   - In `index.html`, under `SECTION 4: PROJECTS` (lines 370–503), each project has `<a href="#" ...>GitHub</a>` and `<a href="#" ...>Live Demo</a>`.
+   - Replace `href="#"` with your real GitHub repository URL and live demo URL.
+2. **Contact Form Formspree ID (`index.html`)**:
+   - Sign up for free at [formspree.io](https://formspree.io), create a form, and copy your Form ID.
+   - In `index.html` line 703, replace `YOUR_FORMSPREE_ID` in `action="https://formspree.io/f/YOUR_FORMSPREE_ID"`.
+   - *(Until you add a Formspree ID, submitting the form automatically opens the visitor's email app addressed to `dsree3947@gmail.com`.)*
 
-## Customization
+## Where to Edit Text, Colors & Links
 
-- **Theme colors**: Edit CSS custom properties in `:root` and `[data-theme="light"]` at the top of `css/style.css`.
-- **Typing roles**: Edit the `ROLES` array in `js/script.js`.
-- **Content**: Edit any section text directly in `index.html`.
+- **Theme colors & fonts**: Edit the CSS variables inside `:root` (dark mode, lines 6–33) and `[data-theme="light"]` (light mode, lines 35–53) at the top of `css/style.css`.
+- **Typing animation titles**: Edit the `ROLES` array at lines 7–11 of `js/script.js`.
+- **All text & personal details**: Edit directly inside `index.html` (each section has a clear comment banner like `SECTION 1: HERO`, `SECTION 2: ABOUT`, etc.).
 
-## Local Preview
+## Preview Locally
 
-Open `index.html` in a browser or serve the folder locally:
+Open `index.html` directly in your browser, or run a simple local server in PowerShell:
 
 ```powershell
 python -m http.server 8080
 ```
 
-Then visit `http://localhost:8080`.
+Then open `http://localhost:8080` in your browser.
 
-## Deploying to GitHub Pages
+## Deploy to GitHub Pages
 
-1. Create a public GitHub repository named **`Divyasree0609.github.io`**.
+1. Create a **public** repository on GitHub named **`Divyasree0609.github.io`**.
 2. Push this folder to the `main` branch:
    ```powershell
    git remote add origin https://github.com/Divyasree0609/Divyasree0609.github.io.git
+   git branch -M main
    git push -u origin main
    ```
-3. On GitHub, go to **Settings → Pages**, set **Source** to **Deploy from a branch**, choose **`main`** and **`/ (root)`**, and click **Save**.
-4. Your site will go live at `https://divyasree0609.github.io/`.
+3. On GitHub, go to **Settings → Pages**, set **Source** to **Deploy from a branch**, pick **`main`** and **`/ (root)`**, and click **Save**.
+4. Your site will be live at `https://divyasree0609.github.io/` in 1–2 minutes.

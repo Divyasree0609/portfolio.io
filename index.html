@@ -3,51 +3,61 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO Meta Tags -->
   <title>Divya Sree J — Aspiring AI &amp; Machine Learning Engineer</title>
   <meta
     name="description"
-    content="Portfolio of Divya Sree J, an Aspiring AI & Machine Learning Engineer in Chennai, India skilled in Python, TensorFlow, OpenCV, SQL, and Full-Stack Web Development."
+    content="Portfolio of Divya Sree J, an Aspiring AI & Machine Learning Engineer from Chennai, India skilled in Python, TensorFlow, OpenCV, SQL, and Full-Stack Web Development."
   />
   <meta name="author" content="Divya Sree J" />
   <meta name="theme-color" content="#09090f" />
 
-  <!-- Open Graph / Social Sharing -->
+  <!-- Open Graph Preview Tags (shown when sharing your site link) -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Divya Sree J — Aspiring AI & Machine Learning Engineer" />
   <meta
     property="og:description"
-    content="Explore AI/ML projects, full-stack web apps, internships, and certifications by Divya Sree J."
+    content="Explore AI/ML projects, full-stack web applications, internships, and certifications by Divya Sree J."
   />
   <meta property="og:url" content="https://divyasree0609.github.io/" />
-  <meta property="og:image" content="assets/images/profile-placeholder.svg" />
+  <meta property="og:image" content="assets/images/profile.jpg" />
 
+  <!-- "DS" Monogram Favicon -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Google Font: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
+
+  <!-- Main Stylesheet (relative path for GitHub Pages) -->
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <!-- Accessibility: Skip straight to main content when pressing Tab -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- Scroll Progress Bar -->
+  <!-- Top Scroll Progress Bar -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
   <!-- Subtle AI-Inspired Ambient Background -->
   <div class="bg-glow" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
 
-  <!-- Sticky Navigation -->
+  <!-- Sticky Navigation Bar -->
   <header class="site-header" id="top">
     <nav class="nav container" aria-label="Primary navigation">
+      <!-- Brand Logo -->
       <a href="#hero" class="brand">
         <span class="brand-mark" aria-hidden="true">DS</span>
         <span class="brand-name">Divya Sree J</span>
       </a>
 
+      <!-- Desktop Navigation Links -->
       <ul class="nav-links" id="nav-links">
         <li><a href="#about" data-nav="about">About</a></li>
         <li><a href="#skills" data-nav="skills">Skills</a></li>
@@ -58,7 +68,16 @@
         <li><a href="#contact" data-nav="contact">Contact</a></li>
       </ul>
 
+      <!-- Navbar Right Actions: Resume Download (Desktop), Theme Toggle, Mobile Hamburger -->
       <div class="nav-actions">
+        <a
+          href="assets/resume.pdf"
+          download="Divya_Sree_Resume.pdf"
+          class="btn btn-sm btn-primary nav-resume-btn"
+        >
+          Download Resume
+        </a>
+
         <button
           type="button"
           class="icon-btn"
@@ -96,6 +115,7 @@
       </div>
     </nav>
 
+    <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobile-drawer" hidden>
       <a href="#about" class="mobile-link" data-nav="about">About</a>
       <a href="#skills" class="mobile-link" data-nav="skills">Skills</a>
@@ -108,7 +128,9 @@
   </header>
 
   <main id="main-content">
-    <!-- 1. Hero Section -->
+    <!-- ===================================================================
+         SECTION 1: HERO
+         =================================================================== -->
     <section id="hero" class="hero container">
       <div class="hero-content reveal">
         <div class="status-pill">
@@ -120,6 +142,7 @@
           Hi, I'm <span class="gradient-text">Divya Sree J</span>
         </h1>
 
+        <!-- Typing animation controlled by js/script.js -->
         <p class="hero-typing" aria-live="polite">
           <span class="typing-prefix">Aspiring </span>
           <span id="typed-role" class="typing-role">AI/ML Engineer</span>
@@ -130,8 +153,9 @@
           Solving real-world problems with machine learning, computer vision, data analysis, and clean full-stack web engineering.
         </p>
 
+        <!-- Primary Action Buttons -->
         <div class="hero-cta">
-          <a href="assets/resume.pdf" download="Divya_Sree_J_Resume.pdf" class="btn btn-primary">
+          <a href="assets/resume.pdf" download="Divya_Sree_Resume.pdf" class="btn btn-primary">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
               <polyline points="7 10 12 15 17 10"></polyline>
@@ -139,10 +163,14 @@
             </svg>
             Download Resume
           </a>
+          <a href="assets/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            View Resume
+          </a>
           <a href="#projects" class="btn btn-secondary">View Projects</a>
           <a href="#contact" class="btn btn-ghost">Contact Me</a>
         </div>
 
+        <!-- Quick Social Links -->
         <div class="hero-socials" aria-label="Social links">
           <a href="https://github.com/Divyasree0609" target="_blank" rel="noopener noreferrer" class="social-chip">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -166,20 +194,24 @@
         </div>
       </div>
 
+      <!-- Hero Profile Photo (shown above text on mobile via CSS order) -->
       <div class="hero-media reveal">
         <div class="avatar-ring">
           <img
-            src="assets/images/profile-placeholder.svg"
-            alt="Profile photo placeholder for Divya Sree J"
+            src="assets/images/profile.jpg"
+            alt="Portrait of Divya Sree J"
             width="240"
             height="240"
+            loading="eager"
             class="profile-avatar"
           />
         </div>
       </div>
     </section>
 
-    <!-- 2. About Section -->
+    <!-- ===================================================================
+         SECTION 2: ABOUT
+         =================================================================== -->
     <section id="about" class="section container">
       <div class="section-header reveal">
         <span class="section-eyebrow">01 / About Me</span>
@@ -188,6 +220,23 @@
 
       <div class="about-grid">
         <div class="about-card reveal">
+          <div class="about-profile-row">
+            <div class="avatar-ring avatar-ring-sm">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Portrait of Divya Sree J"
+                width="96"
+                height="96"
+                loading="lazy"
+                class="profile-avatar profile-avatar-sm"
+              />
+            </div>
+            <div>
+              <h3 class="about-name">Divya Sree J</h3>
+              <p class="about-role">Aspiring AI &amp; Machine Learning Engineer</p>
+            </div>
+          </div>
+
           <p class="about-lead">
             Aspiring AI &amp; Machine Learning Engineer with strong skills in data analysis, machine learning and full-stack development. Experienced in building real-world ML projects including computer vision and clustering. Passionate about solving practical problems using AI.
           </p>
@@ -214,7 +263,9 @@
       </div>
     </section>
 
-    <!-- 3. Skills Section -->
+    <!-- ===================================================================
+         SECTION 3: SKILLS
+         =================================================================== -->
     <section id="skills" class="section container">
       <div class="section-header reveal">
         <span class="section-eyebrow">02 / Technical Skills</span>
@@ -245,11 +296,10 @@
                 <path d="M12 2a4 4 0 0 1 4 4v2h2a4 4 0 0 1 0 8h-2v2a4 4 0 0 1-8 0v-2H6a4 4 0 0 1 0-8h2V6a4 4 0 0 1 4-4Z"></path>
               </svg>
             </span>
-            <h3>Machine Learning</h3>
+            <h3>ML</h3>
           </div>
           <div class="badge-list">
-            <span class="skill-badge">Supervised Learning</span>
-            <span class="skill-badge">Unsupervised Learning</span>
+            <span class="skill-badge">Supervised &amp; Unsupervised Learning</span>
             <span class="skill-badge">Model Evaluation</span>
           </div>
         </article>
@@ -316,7 +366,9 @@
       </div>
     </section>
 
-    <!-- 4. Projects Section -->
+    <!-- ===================================================================
+         SECTION 4: PROJECTS (Edit href="#" placeholders with your real URLs)
+         =================================================================== -->
     <section id="projects" class="section container">
       <div class="section-header projects-header reveal">
         <div>
@@ -332,6 +384,7 @@
       </div>
 
       <div class="projects-grid" id="projects-grid">
+        <!-- Project 1 -->
         <article class="project-card reveal" data-category="ai-ml">
           <div class="project-body">
             <div class="project-top">
@@ -339,14 +392,13 @@
             </div>
             <h3 class="project-title">Smart Attendance System</h3>
             <p class="project-desc">
-              Automated attendance tracking pipeline using real-time facial recognition to detect and log faces accurately with OpenCV and Python.
+              Automated attendance using facial recognition built with OpenCV and Python.
             </p>
           </div>
           <div class="project-footer">
             <div class="tag-list">
-              <span class="tag">Python</span>
               <span class="tag">OpenCV</span>
-              <span class="tag">Computer Vision</span>
+              <span class="tag">Python</span>
             </div>
             <div class="project-actions">
               <a href="#" class="btn btn-sm btn-secondary project-link" aria-label="Smart Attendance System GitHub repository">GitHub</a>
@@ -355,6 +407,7 @@
           </div>
         </article>
 
+        <!-- Project 2 -->
         <article class="project-card reveal" data-category="ai-ml web">
           <div class="project-body">
             <div class="project-top">
@@ -362,14 +415,13 @@
             </div>
             <h3 class="project-title">Object Identification System</h3>
             <p class="project-desc">
-              Deep-learning web application that classifies and identifies objects from uploaded images using TensorFlow and Keras models.
+              Web app that classifies objects from uploaded images using TensorFlow and Keras.
             </p>
           </div>
           <div class="project-footer">
             <div class="tag-list">
               <span class="tag">TensorFlow</span>
               <span class="tag">Keras</span>
-              <span class="tag">Python</span>
             </div>
             <div class="project-actions">
               <a href="#" class="btn btn-sm btn-secondary project-link" aria-label="Object Identification System GitHub repository">GitHub</a>
@@ -378,6 +430,7 @@
           </div>
         </article>
 
+        <!-- Project 3 -->
         <article class="project-card reveal" data-category="web">
           <div class="project-body">
             <div class="project-top">
@@ -385,14 +438,13 @@
             </div>
             <h3 class="project-title">College Event Aggregator</h3>
             <p class="project-desc">
-              Centralized platform for discovering, organizing, and managing college events, schedules, and student registrations in one place.
+              Centralized web platform for discovering, organizing, and managing college events.
             </p>
           </div>
           <div class="project-footer">
             <div class="tag-list">
-              <span class="tag">HTML</span>
-              <span class="tag">CSS</span>
-              <span class="tag">JavaScript</span>
+              <span class="tag">Web</span>
+              <span class="tag">HTML / CSS / JS</span>
             </div>
             <div class="project-actions">
               <a href="#" class="btn btn-sm btn-secondary project-link" aria-label="College Event Aggregator GitHub repository">GitHub</a>
@@ -401,6 +453,7 @@
           </div>
         </article>
 
+        <!-- Project 4 -->
         <article class="project-card reveal" data-category="web">
           <div class="project-body">
             <div class="project-top">
@@ -408,7 +461,7 @@
             </div>
             <h3 class="project-title">Hospital Management System</h3>
             <p class="project-desc">
-              Normalized relational database architecture built with SQL to efficiently store, query, and manage doctor profiles and hospital records.
+              Relational database design built with SQL to store and manage doctor profiles efficiently.
             </p>
           </div>
           <div class="project-footer">
@@ -423,6 +476,7 @@
           </div>
         </article>
 
+        <!-- Project 5 -->
         <article class="project-card reveal" data-category="ai-ml web">
           <div class="project-body">
             <div class="project-top">
@@ -430,7 +484,7 @@
             </div>
             <h3 class="project-title">Protopy</h3>
             <p class="project-desc">
-              NLP-powered full-stack application that interprets natural language prompts and generates interactive software prototypes using Python.
+              NLP-based full-stack project that generates software prototypes using Python.
             </p>
           </div>
           <div class="project-footer">
@@ -448,7 +502,9 @@
       </div>
     </section>
 
-    <!-- 5. Experience Section -->
+    <!-- ===================================================================
+         SECTION 5: EXPERIENCE (Vertical Timeline)
+         =================================================================== -->
     <section id="experience" class="section container">
       <div class="section-header reveal">
         <span class="section-eyebrow">04 / Experience</span>
@@ -463,7 +519,7 @@
           </div>
           <p class="timeline-org">Credo Systemz</p>
           <p class="timeline-desc">
-            Worked on SEO, keyword research, and social media campaigns while improving communication and client-handling skills.
+            SEO, keyword research and social media campaigns; improved communication and client-handling skills.
           </p>
         </article>
 
@@ -474,13 +530,15 @@
           </div>
           <p class="timeline-org">Code Alpha</p>
           <p class="timeline-desc">
-            Built responsive web pages and reusable UI components, gaining hands-on experience in debugging and front-end optimization.
+            Built responsive web pages and UI components; gained debugging and optimization experience.
           </p>
         </article>
       </div>
     </section>
 
-    <!-- 6. Education Section -->
+    <!-- ===================================================================
+         SECTION 6: EDUCATION
+         =================================================================== -->
     <section id="education" class="section container">
       <div class="section-header reveal">
         <span class="section-eyebrow">05 / Education</span>
@@ -494,14 +552,16 @@
             <p class="education-school">DMI College of Engineering</p>
           </div>
           <div class="education-badges">
-            <span class="edu-pill">CGPA: 8.27</span>
+            <span class="edu-pill">CGPA 8.27</span>
             <span class="edu-pill">Expected June 2027</span>
           </div>
         </div>
       </article>
     </section>
 
-    <!-- 7. Certifications and Achievements Section -->
+    <!-- ===================================================================
+         SECTION 7: CERTIFICATIONS AND ACHIEVEMENTS
+         =================================================================== -->
     <section id="certifications" class="section container">
       <div class="section-header reveal">
         <span class="section-eyebrow">06 / Credentials</span>
@@ -515,7 +575,7 @@
             <li class="credential-item">
               <div>
                 <strong>AWS Educate Machine Learning</strong>
-                <span class="credential-sub">Cloud &amp; ML Foundations</span>
+                <span class="credential-sub">Machine Learning Foundations</span>
               </div>
               <span class="year-badge">2026</span>
             </li>
@@ -537,7 +597,7 @@
         </div>
 
         <div class="credential-group reveal">
-          <h3 class="credential-heading">Achievements &amp; Hackathons</h3>
+          <h3 class="credential-heading">Achievements</h3>
           <ul class="credential-list">
             <li class="credential-item credential-highlight">
               <div>
@@ -548,17 +608,19 @@
             </li>
             <li class="credential-item">
               <div>
-                <strong>Inter-College Hackathon Participant</strong>
-                <span class="credential-sub">Participated in CCET, ACET, and SRM Hackathons</span>
+                <strong>Hackathon Participant</strong>
+                <span class="credential-sub">Participated in CCET, ACET and SRM Hackathons</span>
               </div>
-              <span class="year-badge">3+ Events</span>
+              <span class="year-badge">Hackathons</span>
             </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- 8. Contact Section -->
+    <!-- ===================================================================
+         SECTION 8: CONTACT
+         =================================================================== -->
     <section id="contact" class="section container">
       <div class="section-header reveal">
         <span class="section-eyebrow">07 / Contact</span>
@@ -568,8 +630,19 @@
       <div class="contact-grid">
         <div class="contact-info reveal">
           <p class="contact-intro">
-            Looking for AI/ML internships, collaborative projects, or full-stack opportunities? Reach out directly or send a message using the form.
+            Open to AI/ML internships, data projects, and full-stack software opportunities. Feel free to reach out or download my resume below.
           </p>
+
+          <div class="contact-resume-wrap">
+            <a href="assets/resume.pdf" download="Divya_Sree_Resume.pdf" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume
+            </a>
+          </div>
 
           <div class="contact-links">
             <a href="mailto:dsree3947@gmail.com" class="contact-link-card">
@@ -623,7 +696,7 @@
           </div>
         </div>
 
-        <!-- Replace YOUR_FORMSPREE_ID with your Formspree form ID, or keep mailto fallback -->
+        <!-- Contact Form: Replace YOUR_FORMSPREE_ID below when ready, or rely on mailto fallback -->
         <form
           class="contact-form reveal"
           id="contact-form"
@@ -652,11 +725,12 @@
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer container">
     <p class="footer-text">
-      &copy; <span id="footer-year"></span> Divya Sree J. Built with HTML, CSS &amp; JavaScript.
+      &copy; <span id="footer-year"></span> Divya Sree J. All rights reserved.
     </p>
-    <a href="#top" class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <a href="#top" class="back-to-top" aria-label="Back to top">
       <span>Back to top</span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="m18 15-6-6-6 6"></path>
@@ -664,9 +738,10 @@
     </a>
   </footer>
 
-  <!-- Toast for placeholder project links -->
+  <!-- Toast message shown when clicking "#" project link placeholders -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
+  <!-- Main JavaScript (relative path for GitHub Pages) -->
   <script src="js/script.js"></script>
 </body>
 </html>
